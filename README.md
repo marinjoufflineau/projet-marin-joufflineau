@@ -180,12 +180,4 @@ Résultat attendu : exécution correcte de tous les tests.
 
 Ces éléments garantissent un fonctionnement sécurisé.
 
-## Auteur
-
-Projet réalisé dans le cadre du module NoSQL.  
-Application développée en PHP avec MongoDB pour démontrer l’utilisation d’une base de données NoSQL dans un projet complet.
-
-## Conclusion
-
-Ce projet démontre la mise en œuvre complète d’une application PHP utilisant MongoDB.  
-Il couvre la gestion de données NoSQL, les relations entre collections, l’authentification, les tests unitaires et une interface d’administration.
+## Marin JOUFFLINEAU B3DS
