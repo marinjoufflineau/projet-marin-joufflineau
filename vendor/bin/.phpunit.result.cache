@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"CommentaireTest::testCommentaireVideRefuse":0.009,"CommentaireTest::testCommentaireTropLongRefuse":0,"UtilsTest::testTagsParsing":0.001,"VoteTest::testVoteInvalideRefuse":0.001}}
